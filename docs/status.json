@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:52-08:00",
+ "updated": "2026-12-15T23:17-08:00",
  "gameDate": "2026-12-14",
  "deals": [
   {
@@ -396,18 +396,6 @@
    "matchup": "Any NBA game",
    "prob": 0.08,
    "basis": "Blend of league rates and this tracker's last 45 games"
-  },
-  {
-   "id": "mcd-kings",
-   "vendor": "McDonald's",
-   "team": "Kings",
-   "offer": "Free McFlurry with $2 purchase",
-   "when": "Kings goal in the last minute of the 2nd",
-   "gameDate": "2026-12-15",
-   "dealDate": "2026-12-16",
-   "matchup": "Kings at DET",
-   "prob": 0.03,
-   "basis": "Blend of league rates and this tracker's last 15 games"
   },
   {
    "id": "jitb-lakers",
