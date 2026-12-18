@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T11:33-08:00",
- "gameDate": "2026-12-16",
+ "updated": "2026-12-18T11:33-08:00",
+ "gameDate": "2026-12-17",
  "deals": [
   {
    "id": "panda",
@@ -66,7 +66,7 @@
    "order": "https://order.habitburger.com/",
    "near": "The Habit Burger Grill",
    "url": "https://www.habitburger.com/dodgers/",
-   "daysLeft": -81,
+   "daysLeft": -82,
    "endingSoon": false,
    "active": false,
    "reason": "Promo ended for the season",
@@ -187,7 +187,7 @@
    "follow": true,
    "ends": "2026-09-27",
    "url": "https://www.bajablasthomeruns.com",
-   "daysLeft": -81,
+   "daysLeft": -82,
    "endingSoon": false,
    "active": false,
    "reason": "Promo ended for the season",
@@ -209,7 +209,7 @@
    "active": false,
    "reason": "Only redeemable Monday to Wednesday",
    "lastActive": "2026-09-29",
-   "daysSinceActive": 78,
+   "daysSinceActive": 79,
    "recentCount": 0
   },
   {
@@ -226,7 +226,7 @@
    "active": false,
    "reason": "No match yesterday",
    "lastActive": "2026-11-28",
-   "daysSinceActive": 18,
+   "daysSinceActive": 19,
    "recentCount": 1
   },
   {
@@ -242,7 +242,7 @@
    "active": false,
    "reason": "No match yesterday",
    "lastActive": "2026-11-28",
-   "daysSinceActive": 18,
+   "daysSinceActive": 19,
    "recentCount": 1
   },
   {
@@ -259,7 +259,7 @@
    "active": false,
    "reason": "No match in the last 2 days",
    "lastActive": "2026-10-31",
-   "daysSinceActive": 46,
+   "daysSinceActive": 47,
    "recentCount": 0
   },
   {
@@ -293,7 +293,7 @@
    "active": false,
    "reason": "No match yesterday",
    "lastActive": "2026-11-28",
-   "daysSinceActive": 18,
+   "daysSinceActive": 19,
    "recentCount": 2
   },
   {
@@ -310,7 +310,7 @@
    "active": false,
    "reason": "No game yesterday",
    "lastActive": "2026-12-03",
-   "daysSinceActive": 13,
+   "daysSinceActive": 14,
    "recentCount": 2
   },
   {
@@ -325,10 +325,10 @@
    "orderLabel": "Open app",
    "near": "McDonald's",
    "url": "https://www.nhl.com/ducks/fans/mcdonalds-ducks-win",
-   "active": true,
-   "reason": "vs VAN, 4-2",
+   "active": false,
+   "reason": "No game yesterday",
    "lastActive": "2026-12-16",
-   "daysSinceActive": 0,
+   "daysSinceActive": 1,
    "recentCount": 4
   },
   {
@@ -344,7 +344,7 @@
    "near": "McDonald's",
    "url": "https://www.mcdonalds.com/us/en-us.html",
    "active": false,
-   "reason": "No game yesterday",
+   "reason": "at PIT, 3-2: no goal in the final minute of the 2nd",
    "lastActive": null,
    "daysSinceActive": null,
    "recentCount": 0
@@ -360,10 +360,10 @@
    "order": "https://www.jackinthebox.com/",
    "near": "Jack in the Box",
    "url": "https://www.jackinthebox.com/location",
-   "active": true,
-   "reason": "at Minnesota Timberwolves, 121-118",
+   "active": false,
+   "reason": "No game yesterday",
    "lastActive": "2026-12-16",
-   "daysSinceActive": 0,
+   "daysSinceActive": 1,
    "recentCount": 8
   },
   {
@@ -377,38 +377,14 @@
    "order": "https://www.doordash.com/",
    "url": "https://www.doordash.com/",
    "active": false,
-   "reason": "Top scorer: Luka Doncic, 42 pts",
+   "reason": "Top scorer: Jamal Murray, 33 pts",
    "lastActive": "2026-12-07",
-   "daysSinceActive": 9,
+   "daysSinceActive": 10,
    "recentCount": 3
   }
  ],
  "errors": [],
  "upcoming": [
-  {
-   "id": "doordash-nba",
-   "vendor": "DoorDash",
-   "team": "NBA",
-   "offer": "50% off one order, up to $10 (DashPass)",
-   "when": "Any NBA player scores 50+",
-   "gameDate": "2026-12-17",
-   "dealDate": "2026-12-18",
-   "matchup": "Any NBA game",
-   "prob": 0.08,
-   "basis": "Blend of league rates and this tracker's last 47 games"
-  },
-  {
-   "id": "mcd-kings",
-   "vendor": "McDonald's",
-   "team": "Kings",
-   "offer": "Free McFlurry with $2 purchase",
-   "when": "Kings goal in the last minute of the 2nd",
-   "gameDate": "2026-12-17",
-   "dealDate": "2026-12-18",
-   "matchup": "Kings at PIT",
-   "prob": 0.03,
-   "basis": "Blend of league rates and this tracker's last 16 games"
-  },
   {
    "id": "jitb-lakers",
    "vendor": "Jack in the Box",
@@ -420,6 +396,42 @@
    "matchup": "Lakers at Minnesota Timberwolves",
    "prob": 0.57,
    "basis": "Blend of league rates and this tracker's last 17 games"
+  },
+  {
+   "id": "doordash-nba",
+   "vendor": "DoorDash",
+   "team": "NBA",
+   "offer": "50% off one order, up to $10 (DashPass)",
+   "when": "Any NBA player scores 50+",
+   "gameDate": "2026-12-18",
+   "dealDate": "2026-12-19",
+   "matchup": "Any NBA game",
+   "prob": 0.08,
+   "basis": "Blend of league rates and this tracker's last 48 games"
+  },
+  {
+   "id": "mcd-kings",
+   "vendor": "McDonald's",
+   "team": "Kings",
+   "offer": "Free McFlurry with $2 purchase",
+   "when": "Kings goal in the last minute of the 2nd",
+   "gameDate": "2026-12-19",
+   "dealDate": "2026-12-20",
+   "matchup": "Kings at CBJ",
+   "prob": 0.03,
+   "basis": "Blend of league rates and this tracker's last 17 games"
+  },
+  {
+   "id": "firehouse",
+   "vendor": "Firehouse Subs",
+   "team": "MLB",
+   "offer": "Buy one medium sub, get one free (Mon to Wed)",
+   "when": "Any MLB game Fri to Sun goes to extras",
+   "gameDate": "2026-12-18",
+   "dealDate": "2026-12-21",
+   "matchup": "Any MLB game this weekend",
+   "prob": 0.55,
+   "basis": "Estimate from typical league rates"
   }
  ]
 }
