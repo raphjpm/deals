@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T11:07-08:00",
- "gameDate": "2026-12-19",
+ "updated": "2026-12-21T14:25-08:00",
+ "gameDate": "2026-12-20",
  "deals": [
   {
    "id": "panda",
@@ -66,7 +66,7 @@
    "order": "https://order.habitburger.com/",
    "near": "The Habit Burger Grill",
    "url": "https://www.habitburger.com/dodgers/",
-   "daysLeft": -84,
+   "daysLeft": -85,
    "endingSoon": false,
    "active": false,
    "reason": "Promo ended for the season",
@@ -187,7 +187,7 @@
    "follow": true,
    "ends": "2026-09-27",
    "url": "https://www.bajablasthomeruns.com",
-   "daysLeft": -84,
+   "daysLeft": -85,
    "endingSoon": false,
    "active": false,
    "reason": "Promo ended for the season",
@@ -207,9 +207,9 @@
    "near": "Firehouse Subs",
    "url": "https://www.firehousesubs.com/offer-terms",
    "active": false,
-   "reason": "Only redeemable Monday to Wednesday",
+   "reason": "No extra-inning games last weekend",
    "lastActive": "2026-09-29",
-   "daysSinceActive": 81,
+   "daysSinceActive": 82,
    "recentCount": 0
   },
   {
@@ -226,7 +226,7 @@
    "active": false,
    "reason": "No match yesterday",
    "lastActive": "2026-11-28",
-   "daysSinceActive": 21,
+   "daysSinceActive": 22,
    "recentCount": 1
   },
   {
@@ -242,7 +242,7 @@
    "active": false,
    "reason": "No match yesterday",
    "lastActive": "2026-11-28",
-   "daysSinceActive": 21,
+   "daysSinceActive": 22,
    "recentCount": 1
   },
   {
@@ -259,7 +259,7 @@
    "active": false,
    "reason": "No match in the last 2 days",
    "lastActive": "2026-10-31",
-   "daysSinceActive": 49,
+   "daysSinceActive": 50,
    "recentCount": 0
   },
   {
@@ -293,7 +293,7 @@
    "active": false,
    "reason": "No match yesterday",
    "lastActive": "2026-11-28",
-   "daysSinceActive": 21,
+   "daysSinceActive": 22,
    "recentCount": 2
   },
   {
@@ -308,9 +308,9 @@
    "near": "Carl's Jr",
    "url": "https://www.therams.com/game-day/promotions",
    "active": false,
-   "reason": "No game yesterday",
+   "reason": "vs Dallas Cowboys, 30-23: 0 interceptions",
    "lastActive": "2026-12-03",
-   "daysSinceActive": 16,
+   "daysSinceActive": 17,
    "recentCount": 2
   },
   {
@@ -326,9 +326,9 @@
    "near": "McDonald's",
    "url": "https://www.nhl.com/ducks/fans/mcdonalds-ducks-win",
    "active": false,
-   "reason": "No game yesterday",
+   "reason": "at EDM, 2-3",
    "lastActive": "2026-12-16",
-   "daysSinceActive": 3,
+   "daysSinceActive": 4,
    "recentCount": 4
   },
   {
@@ -344,7 +344,7 @@
    "near": "McDonald's",
    "url": "https://www.mcdonalds.com/us/en-us.html",
    "active": false,
-   "reason": "at CBJ, 5-6: no goal in the final minute of the 2nd",
+   "reason": "at BUF, 2-5: no goal in the final minute of the 2nd",
    "lastActive": null,
    "daysSinceActive": null,
    "recentCount": 0
@@ -360,10 +360,10 @@
    "order": "https://www.jackinthebox.com/",
    "near": "Jack in the Box",
    "url": "https://www.jackinthebox.com/location",
-   "active": true,
-   "reason": "at Denver Nuggets, 114-106",
+   "active": false,
+   "reason": "No game yesterday",
    "lastActive": "2026-12-19",
-   "daysSinceActive": 0,
+   "daysSinceActive": 1,
    "recentCount": 9
   },
   {
@@ -377,62 +377,14 @@
    "order": "https://www.doordash.com/",
    "url": "https://www.doordash.com/",
    "active": false,
-   "reason": "Top scorer: Cooper Flagg, 48 pts",
+   "reason": "Top scorer: Devin Booker, 35 pts",
    "lastActive": "2026-12-07",
-   "daysSinceActive": 12,
+   "daysSinceActive": 13,
    "recentCount": 3
   }
  ],
  "errors": [],
  "upcoming": [
-  {
-   "id": "firehouse",
-   "vendor": "Firehouse Subs",
-   "team": "MLB",
-   "offer": "Buy one medium sub, get one free (Mon to Wed)",
-   "when": "Any MLB game Fri to Sun goes to extras",
-   "gameDate": "2026-12-20",
-   "dealDate": "2026-12-21",
-   "matchup": "Any MLB game this weekend",
-   "prob": 0.55,
-   "basis": "Estimate from typical league rates"
-  },
-  {
-   "id": "carls-rams",
-   "vendor": "Carl's Jr",
-   "team": "Rams",
-   "offer": "Free Famous Star with Cheese with large drink",
-   "when": "Rams get an interception",
-   "gameDate": "2026-12-20",
-   "dealDate": "2026-12-21",
-   "matchup": "Rams vs Dallas Cowboys",
-   "prob": 0.55,
-   "basis": "Estimate from typical league rates"
-  },
-  {
-   "id": "doordash-nba",
-   "vendor": "DoorDash",
-   "team": "NBA",
-   "offer": "50% off one order, up to $10 (DashPass)",
-   "when": "Any NBA player scores 50+",
-   "gameDate": "2026-12-20",
-   "dealDate": "2026-12-21",
-   "matchup": "Any NBA game",
-   "prob": 0.07,
-   "basis": "Blend of league rates and this tracker's last 50 games"
-  },
-  {
-   "id": "mcd-kings",
-   "vendor": "McDonald's",
-   "team": "Kings",
-   "offer": "Free McFlurry with $2 purchase",
-   "when": "Kings goal in the last minute of the 2nd",
-   "gameDate": "2026-12-20",
-   "dealDate": "2026-12-21",
-   "matchup": "Kings at BUF",
-   "prob": 0.03,
-   "basis": "Blend of league rates and this tracker's last 18 games"
-  },
   {
    "id": "jitb-lakers",
    "vendor": "Jack in the Box",
@@ -443,6 +395,42 @@
    "dealDate": "2026-12-22",
    "matchup": "Lakers vs Indiana Pacers",
    "prob": 0.6,
+   "basis": "Blend of league rates and this tracker's last 19 games"
+  },
+  {
+   "id": "doordash-nba",
+   "vendor": "DoorDash",
+   "team": "NBA",
+   "offer": "50% off one order, up to $10 (DashPass)",
+   "when": "Any NBA player scores 50+",
+   "gameDate": "2026-12-21",
+   "dealDate": "2026-12-22",
+   "matchup": "Any NBA game",
+   "prob": 0.07,
+   "basis": "Blend of league rates and this tracker's last 51 games"
+  },
+  {
+   "id": "mcd-ducks",
+   "vendor": "McDonald's",
+   "team": "Ducks",
+   "offer": "$2 Sausage, Egg & Cheese McGriddles",
+   "when": "Ducks home win",
+   "gameDate": "2026-12-22",
+   "dealDate": "2026-12-23",
+   "matchup": "Ducks vs VGK",
+   "prob": 0.22,
+   "basis": "Blend of league rates and this tracker's last 32 games"
+  },
+  {
+   "id": "mcd-kings",
+   "vendor": "McDonald's",
+   "team": "Kings",
+   "offer": "Free McFlurry with $2 purchase",
+   "when": "Kings goal in the last minute of the 2nd",
+   "gameDate": "2026-12-22",
+   "dealDate": "2026-12-23",
+   "matchup": "Kings at MIN",
+   "prob": 0.03,
    "basis": "Blend of league rates and this tracker's last 19 games"
   }
  ]
