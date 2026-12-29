@@ -339,6 +339,11 @@
    "date": "2026-12-27",
    "active": false,
    "played": false
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "jitb-dodgers": [
@@ -679,6 +684,11 @@
   },
   {
    "date": "2026-12-27",
+   "active": false,
+   "played": false
+  },
+  {
+   "date": "2026-12-28",
    "active": false,
    "played": false
   }
@@ -1023,6 +1033,11 @@
    "date": "2026-12-27",
    "active": false,
    "played": false
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "habit": [
@@ -1363,6 +1378,11 @@
   },
   {
    "date": "2026-12-27",
+   "active": false,
+   "played": false
+  },
+  {
+   "date": "2026-12-28",
    "active": false,
    "played": false
   }
@@ -1707,6 +1727,11 @@
    "date": "2026-12-27",
    "active": false,
    "played": false
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "sunright": [
@@ -2047,6 +2072,11 @@
   },
   {
    "date": "2026-12-27",
+   "active": false,
+   "played": false
+  },
+  {
+   "date": "2026-12-28",
    "active": false,
    "played": false
   }
@@ -2391,6 +2421,11 @@
    "date": "2026-12-27",
    "active": false,
    "played": false
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "elportal": [
@@ -2731,6 +2766,11 @@
   },
   {
    "date": "2026-12-27",
+   "active": false,
+   "played": false
+  },
+  {
+   "date": "2026-12-28",
    "active": false,
    "played": false
   }
@@ -3075,6 +3115,11 @@
    "date": "2026-12-27",
    "active": false,
    "played": false
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "mcd-angels": [
@@ -3415,6 +3460,11 @@
   },
   {
    "date": "2026-12-27",
+   "active": false,
+   "played": false
+  },
+  {
+   "date": "2026-12-28",
    "active": false,
    "played": false
   }
@@ -3759,6 +3809,11 @@
    "date": "2026-12-27",
    "active": false,
    "played": false
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "firehouse": [
@@ -4099,6 +4154,11 @@
   },
   {
    "date": "2026-12-27",
+   "active": false,
+   "played": false
+  },
+  {
+   "date": "2026-12-28",
    "active": false,
    "played": false
   }
@@ -4443,6 +4503,11 @@
    "date": "2026-12-27",
    "active": false,
    "played": false
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "doordash-lafc": [
@@ -4783,6 +4848,11 @@
   },
   {
    "date": "2026-12-27",
+   "active": false,
+   "played": false
+  },
+  {
+   "date": "2026-12-28",
    "active": false,
    "played": false
   }
@@ -5127,6 +5197,11 @@
    "date": "2026-12-27",
    "active": false,
    "played": false
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "carls-sdfc": [
@@ -5467,6 +5542,11 @@
   },
   {
    "date": "2026-12-27",
+   "active": false,
+   "played": false
+  },
+  {
+   "date": "2026-12-28",
    "active": false,
    "played": false
   }
@@ -5811,6 +5891,11 @@
    "date": "2026-12-27",
    "active": false,
    "played": false
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "carls-rams": [
@@ -6151,6 +6236,11 @@
   },
   {
    "date": "2026-12-27",
+   "active": false,
+   "played": false
+  },
+  {
+   "date": "2026-12-28",
    "active": false,
    "played": false
   }
@@ -6495,6 +6585,11 @@
    "date": "2026-12-27",
    "active": true,
    "played": true
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "mcd-kings": [
@@ -6837,6 +6932,11 @@
    "date": "2026-12-27",
    "active": false,
    "played": false
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": true
   }
  ],
  "jitb-lakers": [
@@ -7179,6 +7279,11 @@
    "date": "2026-12-27",
    "active": true,
    "played": true
+  },
+  {
+   "date": "2026-12-28",
+   "active": false,
+   "played": false
   }
  ],
  "doordash-nba": [
@@ -7519,6 +7624,11 @@
   },
   {
    "date": "2026-12-27",
+   "active": false,
+   "played": true
+  },
+  {
+   "date": "2026-12-28",
    "active": false,
    "played": true
   }
